@@ -16,7 +16,7 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
   - **EnabledDevices**
     - Contains a list of found devices of which each device can be set to true or false in order to respectively enable or disable it
   - **LightFX**
-    - **AlienwareDllName** [any string, *"LightFX.dll"*]: Sets the DLL file name of Alienware's LightFX.dll that will be used to load (located in `%WINDIR%/System32` and/or `%WINDIR%/SysWOW64`, depending on your CPU architecture)
+    - **AlienwareDllName** [any string, *"LightFX.dll"*]: Sets the DLL file name of Alienware's LightFX.dll that will be used to load (located in `%WINDIR%\System32` and/or `%WINDIR%\SysWOW64`, depending on your CPU architecture)
     - **AlienwareBackupDllName** [any string, *"LightFX_.dll"*]: Basically the same as *AlienwareDllName*, except that this file is located within the application directory instead of the system directory, can be used if a game includes its own `LightFX.dll` and it's not working without it
   - **Lightpack**
     - **SocketApi**
