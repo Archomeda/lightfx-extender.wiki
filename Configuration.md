@@ -1,4 +1,4 @@
-*This documentation is updated for v0.4.0*
+*This documentation is updated for v0.4.1*
 
 You can configure LightFX Extender by editing `settings.json` that you can find in the `%APPDATA%\LightFX Extender` folder, where `%APPDATA%` is most commonly defined as `C:\Users\<username>\AppData\Roaming`. Within this file, there are many advanced options which are explained below.
 
@@ -29,6 +29,7 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
       - **LightFXMax** [any number 0-255, *255*]: The maximum LED input value from the game
       - **LogitechMin** [any number 0-100, *0*]: The minimum LED output value to the Logitech API
       - **LogitechMax** [any number 0-100, *100*]: The maximum LED output value to the Logitech API
+    - **G110WorkaroundEnabled** [true, *false*]: Enables or disables the [[workaround for the G110|Logitech-G110-Workaround]]
 
 - **Games**
   - **GuildWars2**
