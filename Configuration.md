@@ -8,7 +8,7 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
 
 - **MinimumLogLevel** ["Debug", *"Info"*, "Warning", "Error"]: Changes the minimum log level that should be shown in the log file
 
-- **TimelineUpdateInterval** [any positive integer, **20**]: Defines the sleep period in milliseconds when a timeline is being performed that spans multiple color update iterations
+- **TimelineUpdateInterval** [any positive integer, *20*]: Defines the sleep period in milliseconds when a timeline is being performed that spans multiple color update iterations
 
 - **TrayIcon**
   - **Enabled** [*true*, false]: Enables or disables the tray icon
