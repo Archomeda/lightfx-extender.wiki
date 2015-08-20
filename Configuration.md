@@ -26,7 +26,7 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
       - **PortNumber** [any number 1-65535 as string, *"3636"*]: The port number of the Lightpack API
       - **Key** [any string, *""*]: The key that is used for accessing the Lightpack API
   - **Logitech**
-    - **ColorRange** (used for LED value scaling)
+    - **ColorRange** (used for [[LED value scaling|Logitech Color Range]])
       - **LightFXMin** [any number 0-255, *0*]: The minimum LED input value from the game
       - **LightFXMax** [any number 0-255, *255*]: The maximum LED input value from the game
       - **LogitechMin** [any number 0-100, *0*]: The minimum LED output value to the Logitech API
