@@ -1,4 +1,4 @@
-*This documentation is updated for v0.4.1*
+*This documentation is updated for v0.4.2*
 
 You can configure LightFX Extender by editing `settings.json` that you can find in the `%APPDATA%\LightFX Extender` folder, where `%APPDATA%` is most commonly defined as `C:\Users\<username>\AppData\Roaming`. Within this file, there are many advanced options which are explained below.
 
@@ -7,6 +7,8 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
 - **AutoUpdatesEnabled** [*true*, false]: Enables or disables the automatic update feature of LightFX Extender
 
 - **MinimumLogLevel** ["Debug", *"Info"*, "Warning", "Error"]: Changes the minimum log level that should be shown in the log file
+
+- **TimelineUpdateInterval** [any positive integer, **20**]: Defines the sleep period in milliseconds when a timeline is being performed that spans multiple color update iterations
 
 - **TrayIcon**
   - **Enabled** [*true*, false]: Enables or disables the tray icon
