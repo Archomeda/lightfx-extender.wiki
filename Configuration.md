@@ -1,6 +1,6 @@
-*This documentation is updated for v0.4.2*
+*This documentation is updated for v0.5.0*
 
-You can configure LightFX Extender by editing `settings.json` that you can find in the `%APPDATA%\LightFX Extender` folder, where `%APPDATA%` is most commonly defined as `C:\Users\<username>\AppData\Roaming`. Within this file, there are many advanced options which are explained below.
+You can configure LightFX Extender by editing settings.json that you can find in the "%APPDATA%\LightFX Extender" folder, where `%APPDATA%` is usually defined as `C:\Users\<username>\AppData\Roaming`. Within this file, there are many advanced options which are explained below.
 
 Possible options are shown within the `[` and `]` brackets and separated by a comma. *Italic options* are the default options.
 
@@ -11,7 +11,7 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
 - **TimelineUpdateInterval** [any positive integer, *20*]: Defines the sleep period in milliseconds when a timeline is being performed that spans multiple color update iterations
 
 - **TrayIcon**
-  - **Enabled** [*true*, false]: Enables or disables the tray icon
+  - **Enabled** [*true*, false]: Enables or disables the tray icon (the icon in the notification area on the taskbar)
   - **UseGameIcon** [true, *false*]: Enables or disables the use of the icon of the application that currently uses LightFX Extender; if disabled, the default icon will be loaded
 
 - **Devices**
@@ -31,7 +31,15 @@ Possible options are shown within the `[` and `]` brackets and separated by a co
       - **LightFXMax** [any number 0-255, *255*]: The maximum LED input value from the game
       - **LogitechMin** [any number 0-100, *0*]: The minimum LED output value to the Logitech API
       - **LogitechMax** [any number 0-100, *100*]: The maximum LED output value to the Logitech API
+    - **RestoreLightsOnNullEnabled** [true, *false*]: Enables or disables the feature that the lights will be restored to default when it's actually completely off (all values are 0)
     - **G110WorkaroundEnabled** [true, *false*]: Enables or disables the [[workaround for the G110|Logitech-G110-Workaround]]
+  - **Razer**
+    - **Hardware**
+      - **UseWithKeyboard** [*true*, false]: Enables or disables keyboard support
+      - **UseWithMouse** [*true*, false]: Enables or disables mouse support
+      - **UseWithHeadset** [*true*, false]: Enables or disables headset support
+      - **UseWithMousepad** [*true*, false]: Enables or disables mousepad support
+      - **UseWithKeypad** [*true*, false]: Enables or disables keypad support
 
 - **Games**
   - **GuildWars2**
